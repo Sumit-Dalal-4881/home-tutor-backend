@@ -12,7 +12,7 @@ DATABASE_URL = os.getenv("SUPABASE_DB_URL")
 # value_wild_card = "?"
 # and uncomment conn variable in each section for sqlite3 and comment out psycopg
 
-print(f"DATABASE_URL : {DATABASE_URL}")
+# print(f"DATABASE_URL : {DATABASE_URL}")
 
 def log_session(dml_flag, session_id, files_loaded, files_description, session_time_sec, session_type, session_summary):
     """Starts a new chat session."""

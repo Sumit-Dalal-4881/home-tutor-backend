@@ -36,9 +36,21 @@ load_dotenv()
 
 app = FastAPI()
 
+# Allow local Vite/React origins by default, plus any extra origins via env var (comma-separated)
+default_origins = [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+]
+extra_origins = [
+    origin.strip()
+    for origin in os.getenv("CORS_ORIGINS", "").split(",")
+    if origin.strip()
+]
+allowed_origins = list(dict.fromkeys(default_origins + extra_origins))
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"], # Allows your React app to connect smoothly
+    allow_origins=allowed_origins, # Allows your React app to connect smoothly
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
