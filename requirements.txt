@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+python-multipart
+python-dotenv
+pydantic
+numpy
+psycopg[binary]
+gTTS
+edge-tts
+groq
+langchain-groq
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-google-genai
+google-genai
+pypdfium2

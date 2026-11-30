@@ -1,0 +1,42 @@
+# for backend
+# Environment & Secrets (CRITICAL - never push API keys)
+.env
+.env.*
+!.env.example
+
+# Python Bytecode & Caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Testing & Linters
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Local Temporary Audio / Uploads / Logs
+*.mp3
+*.wav
+*.webm
+*.log
+temp/
+tmp/
+uploads/
+
+# IDE & OS Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# UI
+ui/
